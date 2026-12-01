@@ -695,7 +695,27 @@ window.ATLAS_DATA = (function () {
     ethnoCulture: {
       tier: 'E',
       short: 'Cultural journalism and archival documentation: KnowYourMeme, Reason interviews (South Park, Offerman), Rolling Stone, Pitchfork, The Atlantic.',
-      full: 'Cultural reporting and public archives: <em>The Atlantic</em>, <em>The Guardian</em>, <em>Reason</em>, <em>Pitchfork</em>, Goodreads user lists, and KnowYourMeme documentation (2015-2025).'
+      full: 'Cultural reporting and public archives: <em>The Atlantic</em>, <em>The Guardian</em>, <em>Reason</em>, <em>Pitchfork</em>, and KnowYourMeme documentation (2015-2025).'
+    },
+    goodreadsCon: {
+      tier: 'O',
+      short: 'Goodreads user-voted lists: Best Conservative Books (list/show/11033) and Conservative Books (list/show/15948).',
+      full: 'Goodreads community-voted lists: <em>Best Conservative Books</em> (goodreads.com/list/show/11033) and <em>Conservative Books</em> (goodreads.com/list/show/15948).'
+    },
+    goodreadsLib: {
+      tier: 'O',
+      short: 'Goodreads user-voted list: Best Progressive Reads (list/show/2657, 1,100+ community-voted titles).',
+      full: 'Goodreads community-voted list: <em>Best Progressive Reads</em> (goodreads.com/list/show/2657, 1,100+ titles).'
+    },
+    goodreadsLft: {
+      tier: 'O',
+      short: 'Goodreads user-voted lists: Best Left-Texts (list/show/194805), Literature of the Left (list/show/36992441), and /lit/ Leftist Texts (list/show/73919).',
+      full: 'Goodreads community-voted lists: <em>Best Left-Texts</em> (goodreads.com/list/show/194805), <em>Literature of the Left</em> (goodreads.com/list/show/36992441), and <em>/lit/ Leftist Texts</em> (goodreads.com/list/show/73919).'
+    },
+    goodreadsLtn: {
+      tier: 'O',
+      short: 'Goodreads user-voted list: Best Libertarian Books (list/show/2122).',
+      full: 'Goodreads community-voted list: <em>Best Libertarian Books</em> (goodreads.com/list/show/2122).'
     }
   };
 
@@ -1286,15 +1306,15 @@ window.ATLAS_DATA = (function () {
       cols: {
         con: [
           '<strong>Work as moral duty and dignity.</strong> Rooted in Protestant work-ethic anthropology and Lakoff\'s Work Reward frame {{weber1905}}{{lakoff2016}}. Pew (2023): 71% of Republicans favor Medicaid work requirements vs. 31% of Democrats {{pewWork2023}}.',
-          '<strong>Trades pride and meritocratic grammar.</strong> Strong alignment with non-college working-class voters and Singapore-style "no free lunch" self-reliance norms {{pewCoalitions2024}}{{chua2017}}, which sociologists like Teo You Yenn critique for masking structural disadvantages behind individual merit stories {{teo2018}}.'
+          '<strong>Earned dignity and self-reliance.</strong> Strong alignment with skilled trades and non-college working-class pride {{pewCoalitions2024}}. Parallels Singapore\'s PAP "no free lunch" meritocratic ethic, where supporting oneself and one\'s family through honest work is treated as the foundation of personal dignity and social cohesion {{chua2017}}.'
         ],
         lib: [
           '<strong>Work as self-actualization ("workism").</strong> Career serves as meaning, identity, and civic contribution {{thompson2019}}. Bonica donor data reflect a clear mission-vs-compensation trade-off in education and nonprofits {{bonica2014}}.',
           '<strong>Regulated Work Exchange.</strong> Accepts labor markets when paired with safety nets, family leave, and work-life balance norms {{lakoff2016}}.'
         ],
         lft: [
-          '<strong>Surplus extraction and union revival.</strong> Views wage labor through Marx\'s extraction lens and Graeber\'s critique of hollow bureaucracy {{marx1867}}{{graeber2018}}. NLRB union-election petitions jumped 53% in FY 2022 alongside high-profile strikes {{nlrb2024}}.',
-          '<strong>Organizing paradox.</strong> Rejects capitalist grind culture while often normalizing exhausting hours in movement organizing {{ethnoLeft}}.'
+          '<strong>Surplus extraction and structural critique.</strong> Views wage labor through Marx\'s extraction lens and Graeber\'s critique of hollow bureaucracy {{marx1867}}{{graeber2018}}. Left-leaning sociologists such as Teo You Yenn argue that meritocratic "no free lunch" narratives treat structural poverty as individual failure, masking uneven starting lines facing low-wage families {{teo2018}}.',
+          '<strong>Union revival and organizing paradox.</strong> NLRB union-election petitions jumped 53% in FY 2022 alongside high-profile strikes {{nlrb2024}}, even as activists often pour exhausting hours into movement work while rejecting capitalist grind culture {{ethnoLeft}}.'
         ],
         ltn: [
           '<strong>Pure voluntary contract.</strong> Treats wages as mutual exchange; minimum wages are opposed as coercive interference rather than merely inefficient {{friedman1962}}{{lakoff2016}}.',
@@ -1331,24 +1351,24 @@ window.ATLAS_DATA = (function () {
       id: 'books-reading',
       domain: 'culture',
       title: 'Books and reading diet',
-      hint: 'Nonfiction canons, fiction registers, and reading rituals',
-      intro: 'Personal bookshelves often reveal ideological instincts faster than stated policy platforms. Each tradition maintains both an intellectual canon and a narrative fiction register.',
+      hint: 'Top Goodreads user-voted political lists and fiction registers',
+      intro: 'Rather than guessing ideological reading lists, the canons below draw directly from Goodreads\' largest community-voted political lists across all four camps, alongside each tradition\'s recurring fiction register.',
       cols: {
         con: [
-          '<strong>Canon.</strong> Burke, Sowell (<em>A Conflict of Visions</em>), Chesterton, C. S. Lewis, Russell Kirk, Patrick Deneen, and Jordan Peterson.',
-          '<strong>History and fiction.</strong> Founding Fathers and military history (McCullough, Chernow, Roberts), devotional reading, and competence-centered thrillers (Tom Clancy, Vince Flynn) {{ethnoCulture}}.'
+          '<strong>Top Goodreads Conservative lists.</strong> Russell Kirk (<em>The Conservative Mind</em>), Barry Goldwater (<em>The Conscience of a Conservative</em>), Edmund Burke (<em>Reflections on the Revolution in France</em>), Alexis de Tocqueville (<em>Democracy in America</em>), Thomas Sowell (<em>A Conflict of Visions</em>, <em>Basic Economics</em>), Friedrich Hayek (<em>The Road to Serfdom</em>), Mark Levin (<em>Liberty and Tyranny</em>), and J. D. Vance (<em>Hillbilly Elegy</em>) {{goodreadsCon}}.',
+          '<strong>History and fiction.</strong> Founding Fathers and military history (David McCullough, Ron Chernow, Andrew Roberts), devotional reading, and competence-centered thrillers (Tom Clancy, Vince Flynn) {{ethnoCulture}}.'
         ],
         lib: [
-          '<strong>Canon.</strong> Rawls, George Lakoff (<em>Moral Politics</em>), Harari, Pinker, Gladwell, Matthew Desmond, and Ta-Nehisi Coates {{lakoff2016}}.',
-          '<strong>Fiction and social reading.</strong> Literary fiction, memoirs, and book clubs as an enduring liberal civic-social institution {{ethnoCulture}}.'
+          '<strong>Top Goodreads Progressive &amp; Liberal lists.</strong> Howard Zinn (<em>A People\'s History of the United States</em>), Michelle Alexander (<em>The New Jim Crow</em>), Paul Krugman (<em>The Conscience of a Liberal</em>), Ta-Nehisi Coates (<em>Between the World and Me</em>), Isabel Wilkerson (<em>Caste</em>), Barbara Ehrenreich (<em>Nickel and Dimed</em>), Robert Reich (<em>Saving Capitalism</em>), and Jane Mayer (<em>Dark Money</em>) {{goodreadsLib}}.',
+          '<strong>Fiction and social reading.</strong> Literary fiction, political memoirs, and book clubs as an enduring liberal civic-social institution {{ethnoCulture}}.'
         ],
         lft: [
-          '<strong>Theory canon.</strong> Marx, Gramsci, Foucault, Fanon, Mark Fisher, David Graeber, Angela Davis, Naomi Klein, and Verso Books titles.',
-          '<strong>Speculative fiction.</strong> Ursula K. Le Guin (<em>The Dispossessed</em>), Octavia Butler, China Mieville, and Kim Stanley Robinson as political thought experiments {{ethnoLeft}}.'
+          '<strong>Top Goodreads Leftist lists.</strong> Karl Marx and Friedrich Engels (<em>The Communist Manifesto</em>, <em>Capital</em>), Mark Fisher (<em>Capitalist Realism</em>), Frantz Fanon (<em>The Wretched of the Earth</em>), Vladimir Lenin (<em>The State and Revolution</em>), Eduardo Galeano (<em>Open Veins of Latin America</em>), Michael Parenti (<em>Blackshirts and Reds</em>), Edward Herman and Noam Chomsky (<em>Manufacturing Consent</em>), and Naomi Klein (<em>The Shock Doctrine</em>) {{goodreadsLft}}.',
+          '<strong>Speculative fiction.</strong> Ursula K. Le Guin (<em>The Dispossessed</em>), Octavia Butler, China Mieville, and Kim Stanley Robinson as systemic thought experiments {{ethnoLeft}}.'
         ],
         ltn: [
-          '<strong>Austrian and rationalist canon.</strong> Hayek, Mises, Friedman, Nozick, Bastiat, Ayn Rand (consistently #1 on user-voted libertarian book lists), Nassim Taleb, and Stoic texts {{ethnoCulture}}{{ethnoLibt}}.',
-          '<strong>Hard sci-fi.</strong> Heinlein (<em>The Moon Is a Harsh Mistress</em>), Neal Stephenson, and Vernor Vinge exploring spontaneous order.'
+          '<strong>Top Goodreads Libertarian lists.</strong> Ayn Rand (<em>Atlas Shrugged</em>, <em>The Fountainhead</em>), Frederic Bastiat (<em>The Law</em>), Henry Hazlitt (<em>Economics in One Lesson</em>), Friedrich Hayek (<em>The Road to Serfdom</em>), Ludwig von Mises (<em>Human Action</em>), Murray Rothbard (<em>Anatomy of the State</em>, <em>For a New Liberty</em>), Milton Friedman (<em>Capitalism and Freedom</em>), Robert Nozick (<em>Anarchy, State, and Utopia</em>), and David Boaz (<em>The Libertarian Mind</em>) {{goodreadsLtn}}.',
+          '<strong>Hard sci-fi.</strong> Robert A. Heinlein (<em>The Moon Is a Harsh Mistress</em>, which popularized "TANSTAAFL"), Neal Stephenson, and Vernor Vinge exploring spontaneous order {{goodreadsLtn}}{{ethnoLibt}}.'
         ]
       }
     },
