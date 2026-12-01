@@ -60,6 +60,51 @@ window.ATLAS_DATA = (function () {
       short: 'Frimer, Tell & Haidt (2015). Liberals condemn sacrilege too: The harmless desecration of Cerro Torre. SPPS, 6(8), 878-886.',
       full: 'Frimer, J. A., Tell, C. E., &amp; Haidt, J. (2015). Liberals condemn sacrilege too: The harmless desecration of Cerro Torre. <em>Social Psychological and Personality Science, 6</em>(8), 878-886.'
     },
+    graham2012: {
+      tier: 'P',
+      short: 'Graham, Nosek & Haidt (2012). The moral stereotypes of liberals and conservatives (N = 2,212): both sides exaggerate moral gaps; liberals were least accurate. PLOS ONE, 7(12), e50092.',
+      full: 'Graham, J., Nosek, B. A., &amp; Haidt, J. (2012). The moral stereotypes of liberals and conservatives: Exaggeration of differences across the political spectrum (N = 2,212). <em>PLOS ONE, 7</em>(12), e50092.'
+    },
+    finkel2020: {
+      tier: 'P',
+      short: 'Finkel et al. (2020). Political sectarianism in America: Othering, aversion, and moralization now eclipse policy disagreement. Science, 370(6516), 533-536.',
+      full: 'Finkel, E. J., Bail, C. A., Cikara, M., Ditto, P. H., Iyengar, S., Klar, S., Mason, L., McGrath, M. C., Nyhan, B., Rand, D. G., Skitka, L. J., Tucker, J. A., Van Bavel, J. J., Wang, C. S., &amp; Druckman, J. N. (2020). Political sectarianism in America. <em>Science, 370</em>(6516), 533-536.'
+    },
+    brandt2014: {
+      tier: 'P',
+      short: 'Brandt, Reyna, Chambers, Crawford & Wetherell (2014). The ideological-conflict hypothesis: Intolerance among both liberals and conservatives. CDPS, 23(1), 27-34.',
+      full: 'Brandt, M. J., Reyna, C., Chambers, J. R., Crawford, J. T., &amp; Wetherell, G. (2014). The ideological-conflict hypothesis: Intolerance among both liberals and conservatives. <em>Current Directions in Psychological Science, 23</em>(1), 27-34.'
+    },
+    gerber2010: {
+      tier: 'P',
+      short: 'Gerber, Huber, Doherty, Dowling & Ha (2010). Personality and political attitudes: Big Five traits map differently onto social vs. economic ideology. APSR, 104(1), 111-133.',
+      full: 'Gerber, A. S., Huber, G. A., Doherty, D., Dowling, C. M., &amp; Ha, S. E. (2010). Personality and political attitudes: Relationships across issue domains and political contexts. <em>American Political Science Review, 104</em>(1), 111-133.'
+    },
+    pennycook2019: {
+      tier: 'P',
+      short: 'Pennycook & Rand (2019). Lazy, not biased: Analytic thinking improves truth discernment across both liberals and conservatives. Cognition, 188, 39-50.',
+      full: 'Pennycook, G., &amp; Rand, D. G. (2019). Lazy, not biased: Susceptibility to partisan fake news is better explained by lack of reasoning than by motivated reasoning. <em>Cognition, 188</em>, 39-50.'
+    },
+    kahan2017: {
+      tier: 'P',
+      short: 'Kahan, Peters, Dawson & Slovic (2017). Motivated numeracy and enlightened self-government: higher math skill increases polarization on politicized data. Behavioural Public Policy, 1(1), 54-86.',
+      full: 'Kahan, D. M., Peters, E., Dawson, E. C., &amp; Slovic, P. (2017). Motivated numeracy and enlightened self-government. <em>Behavioural Public Policy, 1</em>(1), 54-86.'
+    },
+    ashton2023: {
+      tier: 'B',
+      short: 'Ashton (2023). Individual Differences and Personality (4th ed., Academic Press) & Lee, Ashton et al. (2010): HEXACO Honesty-Humility uniquely predicts SDO while low Openness predicts RWA.',
+      full: 'Ashton, M. C. (2023). <em>Individual Differences and Personality</em> (4th ed.). Academic Press; Lee, K., Ashton, M. C., Ogunfowora, B., Bourdage, J. S., &amp; Shin, K. H. (2010). The personality bases of socio-political attitudes: The role of Honesty-Humility and Openness to Experience. <em>Journal of Research in Personality, 44</em>(1), 115-119.'
+    },
+    storr2021: {
+      tier: 'B',
+      short: 'Storr (2021). The Status Game: On Social Position and How We Use It (William Collins): Dominance, Virtue, and Success status games across human tribes.',
+      full: 'Storr, W. (2021). <em>The Status Game: On Social Position and How We Use It</em>. William Collins.'
+    },
+    teo2018: {
+      tier: 'B',
+      short: 'Teo (2018). This Is What Inequality Looks Like (Ethos Books): ethnographic critique of meritocratic self-reliance narratives in Singapore.',
+      full: 'Teo, Y. Y. (2018). <em>This Is What Inequality Looks Like</em>. Ethos Books.'
+    },
 
     // Modern Replication, Meta-Analyses & Personality-Politics
     sibley2012: {
@@ -760,7 +805,7 @@ window.ATLAS_DATA = (function () {
       lib: '<strong>Systemic Causation Plus Enlightenment Rationalism.</strong> Recognizes systemic causes in climate, public health, and economics, yet Lakoff critiques liberals for their own cognitive blind spot: clinging to an outdated Enlightenment myth that reciting raw facts without moral framing will automatically persuade opponents {{lakoff2016}}.',
       lft: '<strong>Total Systemic Causation.</strong> Treats structural chains and feedback loops (capital accumulation, colonial history, housing policy) as the primary explanatory engine behind nearly every individual outcome {{marx1867}}.',
       ltn: '<strong>Emergent Spontaneous Order.</strong> Understands complex systems deeply through Hayekian economics (prices coordinating decentralized knowledge), yet strongly resists central planners trying to steer systemic outcomes from the top down {{hayek1945}}.',
-      empirical: '<strong>Empirical check:</strong> Lakoff\'s warning that raw facts rarely dislodge identity-linked beliefs is corroborated by Ditto et al.\'s (2019) meta-analysis of 51 studies showing strong, symmetric partisan motivated reasoning across both liberals and conservatives {{ditto2019}}.'
+      empirical: '<strong>Empirical check:</strong> Lakoff\'s warning that raw facts rarely dislodge identity-linked beliefs is corroborated by Ditto et al.\'s (2019) meta-analysis of 51 studies showing symmetric partisan motivated reasoning {{ditto2019}} and Kahan et al.\'s (2017) "motivated numeracy" experiments, where higher mathematical skill actually increased polarization on politicized data {{kahan2017}}.'
     },
     {
       id: 'radial',
@@ -826,29 +871,29 @@ window.ATLAS_DATA = (function () {
   ];
 
   const MFQ_PROFILES = {
-    con: { name: 'Conservative', color: '#b3392b', values: { care: 3.1, equality: 2.1, proportionality: 3.9, loyalty: 3.4, authority: 3.5, purity: 3.2, liberty: 3.4 } },
-    lib: { name: 'Liberal',      color: '#1e6091', values: { care: 3.8, equality: 3.8, proportionality: 3.0, loyalty: 2.4, authority: 2.2, purity: 1.9, liberty: 3.0 } },
-    lft: { name: 'Leftist',      color: '#8e2450', values: { care: 4.1, equality: 4.4, proportionality: 2.4, loyalty: 2.2, authority: 1.7, purity: 1.5, liberty: 3.2 } },
-    ltn: { name: 'Libertarian',  color: '#8f6211', values: { care: 2.6, equality: 1.8, proportionality: 4.0, loyalty: 1.9, authority: 1.6, purity: 1.4, liberty: 4.4 } }
+    con: { name: 'Conservative', color: '#ef5350', values: { care: 3.1, equality: 2.1, proportionality: 3.9, loyalty: 3.4, authority: 3.5, purity: 3.2, liberty: 3.4 } },
+    lib: { name: 'Liberal',      color: '#4da3ff', values: { care: 3.8, equality: 3.8, proportionality: 3.0, loyalty: 2.4, authority: 2.2, purity: 1.9, liberty: 3.0 } },
+    lft: { name: 'Leftist',      color: '#e066a6', values: { care: 4.1, equality: 4.4, proportionality: 2.4, loyalty: 2.2, authority: 1.7, purity: 1.5, liberty: 3.2 } },
+    ltn: { name: 'Libertarian',  color: '#eab338', values: { care: 2.6, equality: 1.8, proportionality: 4.0, loyalty: 1.9, authority: 1.6, purity: 1.4, liberty: 4.4 } }
   };
 
   const BIG_FIVE = [
     {
       key: 'openness',
       name: 'Openness to Experience',
-      meta: 'Meta-analysis (73 studies, N = 71,895): r = -0.18 with conservatism (Sibley et al., 2012). Strongest trait link, yet modest.',
+      meta: 'Meta-analysis (73 studies, N = 71,895): r = -0.18 with conservatism (Sibley et al., 2012). Strongest trait link, stronger on social than economic issues (Gerber et al., 2010).',
       scores: { con: 42, lib: 66, lft: 72, ltn: 65 }
     },
     {
       key: 'conscientiousness',
       name: 'Conscientiousness',
-      meta: 'Meta-analysis: r = +0.10 with conservatism (Sibley et al., 2012). Driven mainly by orderliness and duty facets.',
+      meta: 'Meta-analysis: r = +0.10 with conservatism (Sibley et al., 2012). Predicts both social and economic conservatism (Gerber et al., 2010).',
       scores: { con: 62, lib: 50, lft: 45, ltn: 54 }
     },
     {
       key: 'agreeableness',
       name: 'Agreeableness',
-      meta: 'Weak overall left-right split (compassion tilts liberal; politeness tilts conservative), with a clear dip among libertarians (Iyer et al., 2012).',
+      meta: 'Splits cleanly by domain: predicts economically liberal redistribution yet socially conservative traditionalism (Gerber et al., 2010), with a clear dip among libertarians (Iyer et al., 2012).',
       scores: { con: 54, lib: 58, lft: 52, ltn: 38 }
     },
     {
@@ -868,8 +913,13 @@ window.ATLAS_DATA = (function () {
   const SYMMETRY_ITEMS = [
     {
       pattern: 'Symmetric across left and right',
-      title: 'Partisan confirmation bias is bipartisan',
-      body: 'Across 51 experimental studies (N approx. 18,000), Ditto et al. (2019) found liberals and conservatives evaluate identical evidence with nearly equal partisan bias (r approx. 0.24 on both sides) {{ditto2019}}.'
+      title: 'Partisan bias, motivated numeracy, and ideological intolerance',
+      body: 'Across 51 experiments (N approx. 18,000), Ditto et al. (2019) found equal partisan bias on both wings {{ditto2019}}, Kahan et al. (2017) found higher numeracy increases polarization on politicized data {{kahan2017}}, and Brandt et al. (2014) showed both sides exhibit comparable intolerance toward worldview-threatening groups {{brandt2014}}.'
+    },
+    {
+      pattern: 'Symmetric sectarian escalation',
+      title: 'Political sectarianism eclipses policy disagreement',
+      body: 'Finkel et al. (2020, Science) argue US polarization has shifted into sectarianism driven by othering, aversion, and moralization, while Graham, Nosek &amp; Haidt (2012, N = 2,212) showed both sides sharply exaggerate the other\'s moral extremity {{finkel2020}}{{graham2012}}.'
     },
     {
       pattern: 'Horseshoe (extremes on both flanks)',
@@ -890,6 +940,16 @@ window.ATLAS_DATA = (function () {
       pattern: 'Global exception (99 nations)',
       title: 'Western left-right bundling is globally rare',
       body: 'Across 99 nations, Malka, Lelkes &amp; Soto (2019) found cultural conservatism often correlates negatively with free-market economic attitudes. Globally, "Protection" (culturally traditional + economically left) vs. "Freedom" (socially liberal + market-oriented) is more common than US-style alignment {{malka2019}}.'
+    },
+    {
+      pattern: 'Beyond the Big Five (HEXACO)',
+      title: 'Honesty-Humility separates hierarchy from traditionalism',
+      body: 'Ashton &amp; Lee\'s six-factor HEXACO model adds incremental predictive power over the Big Five: low Honesty-Humility is the primary personality correlate of Social Dominance Orientation (hierarchy), whereas low Openness drives Right-Wing Authoritarianism (conformity) {{ashton2023}}.'
+    },
+    {
+      pattern: 'Status psychology across tribes',
+      title: 'Dominance, Virtue, and Success status games',
+      body: 'Will Storr (2021) synthesizes prestige research into three status currencies: dominance (force), virtue (conspicuous moral duty and rule enforcement), and success (measurable competence) {{storr2021}}. Political tribes mix all three while disagreeing fiercely over which virtue or competence counts.'
     },
     {
       pattern: 'Reciprocal causality',
@@ -941,7 +1001,7 @@ window.ATLAS_DATA = (function () {
         ],
         lib: [
           '<strong>Individualizing moral core.</strong> Centers morality on Care and Equality while viewing Authority, Loyalty, and Purity with suspicion whenever they restrict individual autonomy {{graham2009}}{{atari2023}}.',
-          '<strong>Moral blind spot in persuasion.</strong> Liberals routinely argue using Care and Equality frames even when addressing conservative audiences, which Lakoff and Feinberg both document as ineffective persuasion {{lakoff2016}}{{feinberg2015}}.'
+          '<strong>Moral blind spot and stereotype exaggeration.</strong> Graham, Nosek &amp; Haidt (2012, N = 2,212) found both sides exaggerate ideological gaps, with liberals least accurate at predicting conservatives\' actual Care and Fairness scores {{graham2012}}. Liberals also routinely argue using Care and Equality frames when addressing conservatives, which Lakoff and Feinberg both document as ineffective persuasion {{lakoff2016}}{{feinberg2015}}.'
         ],
         lft: [
           '<strong>Care, Equality, and anti-oppression liberty.</strong> Scores highest on Equality and expanded Care {{atari2023}}{{waytz2019}}. Loyalty is not absent; it is redirected toward class solidarity and marginalized groups {{proulx2022}}.',
@@ -968,7 +1028,7 @@ window.ATLAS_DATA = (function () {
         lib: [
           '<strong>Higher ambiguity tolerance and Openness.</strong> Replicated robustly across 73 studies (Sibley et al., 2012), though effect size is moderate (r = -0.18) and shrinks under systemic environmental threat {{sibley2012}}.',
           '<strong>No replicated ACC volume advantage.</strong> The 2024 N = 928 MRI replication found zero consistent association between liberalism and anterior cingulate cortex volume {{petropoulos2024}}.',
-          '<strong>Symmetric partisan bias.</strong> Across 51 experiments (N approx. 18,000), liberals exhibit the same magnitude of motivated confirmation bias as conservatives when evaluating politicized evidence {{ditto2019}}.'
+          '<strong>Symmetric partisan bias and analytic discernment.</strong> Across 51 experiments (N approx. 18,000), liberals exhibit the same magnitude of confirmation bias as conservatives {{ditto2019}}, while Pennycook &amp; Rand (2019) show higher analytic reflection improves truth discernment on both wings {{pennycook2019}}.'
         ],
         lft: [
           '<strong>Widest moral circle.</strong> Waytz et al. (2019) found liberals and leftists allocate moral concern further outward to strangers, animals, and future generations, whereas conservatives allocate it more intensely to inner concentric rings {{waytz2019}}.',
@@ -985,7 +1045,7 @@ window.ATLAS_DATA = (function () {
       domain: 'foundations',
       title: 'Authoritarianism and social dominance',
       hint: 'Duckitt dual-process model, Stenner dynamic, and LWA validation',
-      intro: 'Duckitt\'s dual-process model separates two distinct psychological paths often conflated as "right-wing": Right-Wing Authoritarianism (driven by perceiving a dangerous world) and Social Dominance Orientation (driven by perceiving a competitive jungle) {{duckitt2001}}. Recent research also validates an authoritarian cluster on the left.',
+      intro: 'Duckitt\'s dual-process model separates two distinct psychological paths often conflated as "right-wing": Right-Wing Authoritarianism (driven by perceiving a dangerous world) and Social Dominance Orientation (driven by perceiving a competitive jungle) {{duckitt2001}}. In Ashton &amp; Lee\'s HEXACO model, those two axes trace to separate personality roots: low Openness predicts RWA, while low Honesty-Humility predicts SDO {{ashton2023}}. Recent research also validates an authoritarian cluster on the left.',
       cols: {
         con: [
           '<strong>RWA and SDO as separate routes.</strong> Altemeyer\'s RWA (submission to authority, conventionalism, sanctioned aggression) correlates r approx. 0.4-0.6 with social conservatism {{altemeyer1996}}. Pratto &amp; Sidanius\'s SDO (preference for group hierarchy) maps more closely onto economic hierarchy {{pratto1994}}.',
@@ -1122,7 +1182,7 @@ window.ATLAS_DATA = (function () {
       domain: 'culture',
       title: 'Media and information diet',
       hint: 'Parallel ecosystems and Chris Bail\'s social-media prism',
-      intro: 'Each worldview inhabits a distinct information ecosystem with sparse overlap. Chris Bail\'s field experiments demonstrate that simply exposing partisans to opposing social-media feeds often intensifies rather than softens polarization {{bail2021}}.',
+      intro: 'Each worldview inhabits a distinct information ecosystem with sparse overlap. Chris Bail\'s field experiments show exposing partisans to opposing feeds often deepens polarization {{bail2021}}, Finkel et al. (2020) trace the rise of moralized political sectarianism {{finkel2020}}, and Pennycook &amp; Rand (2019) show susceptibility to partisan fake news reflects cognitive laziness more than pure partisan motivation across both sides {{pennycook2019}}.',
       cols: {
         con: [
           '<strong>Core outlets.</strong> Fox News, WSJ editorial pages, talk radio, National Review, Daily Wire, The Free Press, local newspapers, and church networks.',
@@ -1226,7 +1286,7 @@ window.ATLAS_DATA = (function () {
       cols: {
         con: [
           '<strong>Work as moral duty and dignity.</strong> Rooted in Protestant work-ethic anthropology and Lakoff\'s Work Reward frame {{weber1905}}{{lakoff2016}}. Pew (2023): 71% of Republicans favor Medicaid work requirements vs. 31% of Democrats {{pewWork2023}}.',
-          '<strong>Trades pride and meritocratic grammar.</strong> Strong alignment with non-college working-class voters and Singapore-style "no free lunch" self-reliance norms {{pewCoalitions2024}}{{chua2017}}.'
+          '<strong>Trades pride and meritocratic grammar.</strong> Strong alignment with non-college working-class voters and Singapore-style "no free lunch" self-reliance norms {{pewCoalitions2024}}{{chua2017}}, which sociologists like Teo You Yenn critique for masking structural disadvantages behind individual merit stories {{teo2018}}.'
         ],
         lib: [
           '<strong>Work as self-actualization ("workism").</strong> Career serves as meaning, identity, and civic contribution {{thompson2019}}. Bonica donor data reflect a clear mission-vs-compensation trade-off in education and nonprofits {{bonica2014}}.',
@@ -1546,12 +1606,20 @@ window.ATLAS_DATA = (function () {
       body: 'Moral Politics offers a powerful cognitive-metaphor framework (Parts I-V), while Part VI and the 2016 Afterword explicitly argue for progressive politics {{lakoff2016}}. Treat his metaphor analysis as an illuminating lens rather than a neutral empirical census, alongside partial empirical tests {{mcadams2008}}{{barker2006}}.'
     },
     {
+      title: 'Social and economic ideology map onto traits differently',
+      body: 'Gerber et al. (2010) showed Big Five traits do not push uniformly left or right: Agreeableness predicts economically liberal redistribution yet socially conservative traditionalism, and trait-attitude links vary across demographic contexts {{gerber2010}}.'
+    },
+    {
       title: 'Self-report exaggerates moral divides',
-      body: 'Frimer et al. (2015) showed liberals and conservatives react far more similarly to concrete desecration and moral violations than abstract Moral Foundations questionnaires suggest {{frimer2015}}. Consumers also switch brands for social signaling rather than pure belief {{hou2024}}.'
+      body: 'Frimer et al. (2015) showed liberals and conservatives react far more similarly to concrete moral violations than abstract questionnaires suggest {{frimer2015}}, and Graham et al. (2012) found both camps dramatically overestimate their actual moral distance {{graham2012}}. Consumers also switch brands for social signaling {{hou2024}}.'
     },
     {
       title: 'Leftists and libertarians remain under-measured',
       body: 'Most academic datasets collapse leftists into "very liberal" and omit libertarians altogether. Where peer-reviewed data are thin (marked [E]), subcultural observations should be treated as hypotheses rather than representative prevalence estimates {{proulx2022}}{{iyer2012}}.'
+    },
+    {
+      title: 'Longitudinal Harvard cohorts have historical limits',
+      body: 'Vaillant\'s original Grant Study tracked white male Harvard undergraduates from 1938 to 1944 {{vaillant2012}}. Later Glueck inner-city and second-generation extensions broaden generalizability, yet historical cohort limits still apply {{waldinger2023}}.'
     }
   ];
 

@@ -167,17 +167,17 @@
       }).join(' ');
       const poly = document.createElementNS(svgNS, 'polygon');
       poly.setAttribute('points', pts);
-      poly.setAttribute('fill', ring % 2 === 0 ? 'rgba(17,22,26,0.02)' : 'none');
-      poly.setAttribute('stroke', ring === 5 ? '#aeb6ac' : '#d5d9d3');
+      poly.setAttribute('fill', ring % 2 === 0 ? 'rgba(255,255,255,0.02)' : 'none');
+      poly.setAttribute('stroke', ring === 5 ? '#3b3b44' : '#26262c');
       poly.setAttribute('stroke-width', ring === 5 ? '1.3' : '0.8');
       gGrid.appendChild(poly);
 
       const tick = document.createElementNS(svgNS, 'text');
       tick.setAttribute('x', cx + 6);
       tick.setAttribute('y', cy - r + 4);
-      tick.setAttribute('fill', '#4b555e');
+      tick.setAttribute('fill', '#9898a3');
       tick.setAttribute('font-size', '11');
-      tick.setAttribute('font-family', 'Plus Jakarta Sans, sans-serif');
+      tick.setAttribute('font-family', 'DM Sans, sans-serif');
       tick.textContent = String(ring);
       gGrid.appendChild(tick);
     }
@@ -191,7 +191,7 @@
       line.setAttribute('y1', cy);
       line.setAttribute('x2', end.x.toFixed(1));
       line.setAttribute('y2', end.y.toFixed(1));
-      line.setAttribute('stroke', '#d5d9d3');
+      line.setAttribute('stroke', '#26262c');
       line.setAttribute('stroke-width', '1');
       gAxes.appendChild(line);
 
@@ -199,10 +199,10 @@
       const text = document.createElementNS(svgNS, 'text');
       text.setAttribute('x', labelPos.x.toFixed(1));
       text.setAttribute('y', labelPos.y.toFixed(1));
-      text.setAttribute('fill', '#11161a');
+      text.setAttribute('fill', '#fafafa');
       text.setAttribute('font-size', '13');
       text.setAttribute('font-weight', '600');
-      text.setAttribute('font-family', 'Plus Jakarta Sans, sans-serif');
+      text.setAttribute('font-family', 'Space Grotesk, sans-serif');
 
       if (Math.abs(labelPos.x - cx) < 12) {
         text.setAttribute('text-anchor', 'middle');
@@ -229,19 +229,19 @@
       const poly = document.createElementNS(svgNS, 'polygon');
       poly.setAttribute('points', coords.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' '));
       poly.setAttribute('fill', profile.color);
-      poly.setAttribute('fill-opacity', '0.12');
+      poly.setAttribute('fill-opacity', '0.16');
       poly.setAttribute('stroke', profile.color);
-      poly.setAttribute('stroke-width', '2.2');
+      poly.setAttribute('stroke-width', '2.3');
       gPolys.appendChild(poly);
 
       coords.forEach((p, idx) => {
         const dot = document.createElementNS(svgNS, 'circle');
         dot.setAttribute('cx', p.x.toFixed(1));
         dot.setAttribute('cy', p.y.toFixed(1));
-        dot.setAttribute('r', '4');
+        dot.setAttribute('r', '4.2');
         dot.setAttribute('fill', profile.color);
-        dot.setAttribute('stroke', '#ffffff');
-        dot.setAttribute('stroke-width', '1.2');
+        dot.setAttribute('stroke', '#121215');
+        dot.setAttribute('stroke-width', '1.4');
         const title = document.createElementNS(svgNS, 'title');
         title.textContent = `${profile.name} (${axes[idx].label}): ${profile.values[axes[idx].key].toFixed(1)} / 5`;
         dot.appendChild(title);
@@ -277,7 +277,7 @@
   // 4. Big Five Meta-Analytic Chart & Symmetry Panel
   function renderBigFiveAndSymmetry() {
     const bfEl = document.getElementById('bigfive-chart');
-    const colorHex = { con: '#b3392b', lib: '#1e6091', lft: '#8e2450', ltn: '#8f6211' };
+    const colorHex = { con: '#ef5350', lib: '#4da3ff', lft: '#e066a6', ltn: '#eab338' };
     const names = { con: 'Conservative', lib: 'Liberal', lft: 'Leftist', ltn: 'Libertarian' };
 
     let html = `
